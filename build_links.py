@@ -107,12 +107,12 @@ def listing(slug):
 
 
 def page():
-    chips = "".join(f'<a class="chip" href="#nr-{int(nr)}">{icon(t, "ico xs")}Nr. {int(nr)}</a>' for nr, _, t, _ in VIDEOS)
+    chips = "".join(f'<a class="chip" href="#nr-{int(nr)}">{icon(t, "ico xs")}Nr. {int(nr)}</a>' for nr, _, t, _ in sorted(VIDEOS, reverse=True))
     vids = "\n".join(
         f'<section class="set" id="nr-{int(nr)}" style="--c1:{TYPES[t][0]};--c2:{TYPES[t][1]}">'
         f'<div class="sethead">{icon(t)}<div><div class="setno">Video Nr. {int(nr)}</div>'
         f'<h2>{html.escape(title)}</h2></div><span class="count">{len(slugs)} Produkte</span></div>'
-        + "".join(listing(s) for s in slugs) + "</section>" for nr, title, t, slugs in VIDEOS)
+        + "".join(listing(s) for s in slugs) + "</section>" for nr, title, t, slugs in sorted(VIDEOS, reverse=True))
     cats = {}
     for slug, p in PRODUCTS.items():
         cats.setdefault(p[3], []).append(slug)
