@@ -47,6 +47,10 @@ PRODUCTS = {
 
 # Video-Nummer → (Titel, Typ, [Produkte]) – neueste oben
 VIDEOS = [
+    ("07", "Pokémon-Termine Anfang 2027", "pflanze", ["bundle", "ttb", "kollektion"]),
+    ("06", "Der richtige Ordner für deine Karten", "pflanze", ["ordner", "sleeves", "deckbox"]),
+    ("05", "Pokémon-Karten online kaufen: 2 Dinge prüfen", "kampf", ["ttb", "bundle", "display"]),
+    ("04", "Penny Sleeve oder Toploader?", "blitz", ["sleeves", "toploader", "magnet"]),
     ("08", "Die 5 teuersten Pokémon-Karten", "blitz", ["toploader", "magnet", "sleeves"]),
     ("03", "ETB, Bundle oder Display?", "psycho", ["ttb", "bundle", "display"]),
     ("02", "5 Geschenke für Pokémon-Fans", "feuer", ["ttb", "bundle", "ordner", "sleeves", "kollektion"]),
